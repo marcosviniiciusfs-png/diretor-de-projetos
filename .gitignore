@@ -1,0 +1,27 @@
+node_modules
+.next
+out
+dist
+
+# env (NUNCA commitar tokens!)
+.env
+.env.local
+.env*.local
+
+# logs
+*.log
+npm-debug.log*
+
+# misc
+.DS_Store
+*.pem
+.vscode
+.idea
+
+# config local do Claude Code (ferramentas/preferências pessoais)
+.claude/
+
+# dados internos / relatórios gerados localmente (clientes, IDs, valores)
+acessos-meta.md
+*.csv
+.next-dev.log
