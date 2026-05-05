@@ -1,0 +1,891 @@
+{
+  "act_1466530014727381": {
+    "120243970359740652": {
+      "name": "1/01 - IMOVEL - FORMULÁRIO WHATSAPP - 31/02",
+      "imp": 1761,
+      "clk": 33,
+      "spend": 38.97,
+      "ctr": 1.873935,
+      "conv": 1773,
+      "status": "ACTIVE"
+    },
+    "120244180442680652": {
+      "name": "03/10 - IMOVEL - FORMULÁRIO WHATSAPP - 03/04",
+      "imp": 838,
+      "clk": 42,
+      "spend": 28.49,
+      "ctr": 5.011933,
+      "conv": 1166,
+      "status": "ACTIVE"
+    },
+    "120245122582260652": {
+      "name": "04 - IMOVEL - FORMULÁRIO WHATSAPP - 18/04",
+      "imp": 331,
+      "clk": 11,
+      "spend": 8.33,
+      "ctr": 3.323263,
+      "conv": 424,
+      "status": "PAUSED"
+    },
+    "120245810486800652": {
+      "name": "1/01 - IMOVEL - FORMULÁRIO WHATSAPP - 27/04",
+      "imp": 1732,
+      "clk": 85,
+      "spend": 40.74,
+      "ctr": 4.907621,
+      "conv": 2123,
+      "status": "ACTIVE"
+    },
+    "120245945276160652": {
+      "name": "1/01 - IMOVEL - FORMULÁRIO WHATSAPP -- 29/04",
+      "imp": 411,
+      "clk": 17,
+      "spend": 8.68,
+      "ctr": 4.136253,
+      "conv": 462,
+      "status": "ACTIVE"
+    }
+  },
+  "act_957167073037577": {
+    "120244746884590361": {
+      "name": "03 - IMÓVEL - LEADS - 25/04",
+      "imp": 88,
+      "clk": 0,
+      "spend": 2.34,
+      "ctr": 0,
+      "conv": 0,
+      "status": "PAUSED"
+    },
+    "120244746884620361": {
+      "name": "05 - IMÓVEL - LEADS - 25/04",
+      "imp": 120,
+      "clk": 3,
+      "spend": 1.58,
+      "ctr": 2.5,
+      "conv": 0,
+      "status": "PAUSED"
+    },
+    "120244746884630361": {
+      "name": "01 - IMÓVEL - LEADS - 25/04",
+      "imp": 1020,
+      "clk": 42,
+      "spend": 16.15,
+      "ctr": 4.117647,
+      "conv": 14,
+      "status": "ACTIVE"
+    },
+    "120244746884650361": {
+      "name": "04 - IMÓVEL - LEADS - 25/04",
+      "imp": 104,
+      "clk": 5,
+      "spend": 2.05,
+      "ctr": 4.807692,
+      "conv": 2,
+      "status": "PAUSED"
+    },
+    "120244746884720361": {
+      "name": "02 - IMÓVEL - LEADS - 25/04",
+      "imp": 1097,
+      "clk": 56,
+      "spend": 16.91,
+      "ctr": 5.104831,
+      "conv": 17,
+      "status": "ACTIVE"
+    },
+    "120244747239820361": {
+      "name": "01 - CARRO - LEADS - 25/04",
+      "imp": 1216,
+      "clk": 79,
+      "spend": 14.78,
+      "ctr": 6.496711,
+      "conv": 29,
+      "status": "ACTIVE"
+    },
+    "120244747239840361": {
+      "name": "01 - CARRO - LEADS - 25/04",
+      "imp": 95,
+      "clk": 4,
+      "spend": 2.13,
+      "ctr": 4.210526,
+      "conv": 2,
+      "status": "PAUSED"
+    },
+    "120244747239890361": {
+      "name": "01 - CARRO - LEADS - 25/04",
+      "imp": 124,
+      "clk": 3,
+      "spend": 1.75,
+      "ctr": 2.419355,
+      "conv": 2,
+      "status": "ACTIVE"
+    },
+    "120244918695560361": {
+      "name": "02 - IMÓVEL - LEADS - 25/04 — Cópia",
+      "imp": 2864,
+      "clk": 127,
+      "spend": 33.48,
+      "ctr": 4.434358,
+      "conv": 28,
+      "status": "ACTIVE"
+    },
+    "120244918695580361": {
+      "name": "01 - CARRO - LEADS - 25/04 — Cópia",
+      "imp": 3210,
+      "clk": 150,
+      "spend": 35.92,
+      "ctr": 4.672897,
+      "conv": 42,
+      "status": "ACTIVE"
+    },
+    "120244983540140361": {
+      "name": "05 - IMÓVEL - LEADS - 29/04",
+      "imp": 536,
+      "clk": 27,
+      "spend": 7.8,
+      "ctr": 5.037313,
+      "conv": 6,
+      "status": "ACTIVE"
+    },
+    "120244983540150361": {
+      "name": "02 - IMÓVEL - LEADS - 29/04",
+      "imp": 657,
+      "clk": 25,
+      "spend": 7.44,
+      "ctr": 3.805175,
+      "conv": 6,
+      "status": "ACTIVE"
+    },
+    "120244983540160361": {
+      "name": "03 - IMÓVEL - LEADS - 29/04",
+      "imp": 560,
+      "clk": 31,
+      "spend": 7.7,
+      "ctr": 5.535714,
+      "conv": 4,
+      "status": "ACTIVE"
+    },
+    "120244983540170361": {
+      "name": "04 - IMÓVEL - LEADS - 29/04",
+      "imp": 739,
+      "clk": 40,
+      "spend": 7.17,
+      "ctr": 5.41272,
+      "conv": 14,
+      "status": "ACTIVE"
+    },
+    "120244983540180361": {
+      "name": "06 - IMÓVEL - LEADS - 29/04",
+      "imp": 464,
+      "clk": 24,
+      "spend": 7.57,
+      "ctr": 5.172414,
+      "conv": 4,
+      "status": "ACTIVE"
+    }
+  },
+  "act_478905369997301": {
+    "120235615630050726": {
+      "name": "02 - CAMINHÃO- CODICIONAL - 27/11/25",
+      "imp": 916,
+      "clk": 20,
+      "spend": 14.23,
+      "ctr": 2.183406,
+      "conv": 4,
+      "status": "ACTIVE"
+    },
+    "120238821859060726": {
+      "name": "1/0 - CAMINHÃO - SIMULADOR - 29/01",
+      "imp": 2151,
+      "clk": 28,
+      "spend": 25.9,
+      "ctr": 1.30172,
+      "conv": 3,
+      "status": "ACTIVE"
+    },
+    "120240279953390726": {
+      "name": "1/3 - IMÓVEL - SIMULADOR - 02/02",
+      "imp": 2565,
+      "clk": 93,
+      "spend": 16.24,
+      "ctr": 3.625731,
+      "conv": 6,
+      "status": "PAUSED"
+    },
+    "120241097127960726": {
+      "name": "01/03 - IMOVEL - MENSAGEM - FORMULARIO - 19/03",
+      "imp": 1909,
+      "clk": 51,
+      "spend": 15.27,
+      "ctr": 2.671556,
+      "conv": 8,
+      "status": "ACTIVE"
+    },
+    "120241097128010726": {
+      "name": "01/1 - IMOVEL - MENSAGEM - FORMULARIO - 19/03",
+      "imp": 2026,
+      "clk": 38,
+      "spend": 19.09,
+      "ctr": 1.875617,
+      "conv": 6,
+      "status": "PAUSED"
+    },
+    "120243279409080726": {
+      "name": "01/04 - IMOVEL - MENSAGEM - FORMULARIO - 25/04",
+      "imp": 1568,
+      "clk": 38,
+      "spend": 16.06,
+      "ctr": 2.423469,
+      "conv": 8,
+      "status": "PAUSED"
+    },
+    "120243409515900726": {
+      "name": "01/04 - IMOVEL - MENSAGEM - FORMULARIO - 27/04",
+      "imp": 5485,
+      "clk": 123,
+      "spend": 49.35,
+      "ctr": 2.242479,
+      "conv": 36,
+      "status": "ACTIVE"
+    }
+  },
+  "act_1275206380648285": {
+    "120238399991880107": {
+      "name": "01 - VAGA DE EMPREGO - WHATSAPP 02/01",
+      "imp": 1445,
+      "clk": 47,
+      "spend": 18.75,
+      "ctr": 3.252595,
+      "conv": 64,
+      "status": "ACTIVE"
+    },
+    "120240031180830107": {
+      "name": "10 - VAGA DE EMPREGO - WHATSAPP - 10/02",
+      "imp": 628,
+      "clk": 17,
+      "spend": 5.82,
+      "ctr": 2.707006,
+      "conv": 16,
+      "status": "ACTIVE"
+    },
+    "120242168643410107": {
+      "name": "04 - IMOVEL - FORMULARIO - 30/03",
+      "imp": 5019,
+      "clk": 128,
+      "spend": 50.47,
+      "ctr": 2.550309,
+      "conv": 41,
+      "status": "ACTIVE"
+    },
+    "120243350934590107": {
+      "name": "10 - IMOVEL - FORMULARIO - 20/04",
+      "imp": 2219,
+      "clk": 53,
+      "spend": 18.69,
+      "ctr": 2.388463,
+      "conv": 14,
+      "status": "ACTIVE"
+    },
+    "120243763864970107": {
+      "name": "02 - IMOVEL - FORMULARIO - 30/03 — Cópia",
+      "imp": 4951,
+      "clk": 116,
+      "spend": 51.64,
+      "ctr": 2.342961,
+      "conv": 30,
+      "status": "ACTIVE"
+    },
+    "120243763865010107": {
+      "name": "04 - IMOVEL - FORMULARIO - 30/03 — Cópia",
+      "imp": 142,
+      "clk": 3,
+      "spend": 1.36,
+      "ctr": 2.112676,
+      "conv": 0,
+      "status": "PAUSED"
+    },
+    "120243763865020107": {
+      "name": "01 - IMOVEL - FORMULARIO - 30/03 — Cópia",
+      "imp": 138,
+      "clk": 2,
+      "spend": 1.45,
+      "ctr": 1.449275,
+      "conv": 0,
+      "status": "PAUSED"
+    },
+    "120243763865030107": {
+      "name": "06 - IMOVEL - FORMULARIO - 30/03 — Cópia",
+      "imp": 6553,
+      "clk": 234,
+      "spend": 49.2,
+      "ctr": 3.570884,
+      "conv": 72,
+      "status": "ACTIVE"
+    }
+  },
+  "act_1774021543221635": {
+    "120243460346260296": {
+      "name": "02 - IMÓVEL 0116 - 25/04",
+      "imp": 2091,
+      "clk": 29,
+      "spend": 23.3,
+      "ctr": 1.386896,
+      "conv": 833,
+      "status": "ACTIVE"
+    },
+    "120243724554390296": {
+      "name": "01 - IMÓVEL 0116 - 28/04",
+      "imp": 1004,
+      "clk": 9,
+      "spend": 13,
+      "ctr": 0.896414,
+      "conv": 621,
+      "status": "ACTIVE"
+    },
+    "120243724692470296": {
+      "name": "01 - IMÓVEL - 29/04",
+      "imp": 932,
+      "clk": 21,
+      "spend": 11.22,
+      "ctr": 2.253219,
+      "conv": 946,
+      "status": "ACTIVE"
+    }
+  },
+  "act_767057339654401": {
+    "120243473853340675": {
+      "name": "08 - VEICULO- LEADS 04/04",
+      "imp": 1124,
+      "clk": 26,
+      "spend": 16.3,
+      "ctr": 2.313167,
+      "conv": 2,
+      "status": "ACTIVE"
+    },
+    "120243473853370675": {
+      "name": "07 - IMOVEL - LEADS 04/04",
+      "imp": 1514,
+      "clk": 45,
+      "spend": 16.48,
+      "ctr": 2.972259,
+      "conv": 10,
+      "status": "ACTIVE"
+    },
+    "120244133764650675": {
+      "name": "02 - IMOVEL - LEADS 16/04",
+      "imp": 1172,
+      "clk": 33,
+      "spend": 11.44,
+      "ctr": 2.8157,
+      "conv": 4,
+      "status": "PAUSED"
+    },
+    "120244458253320675": {
+      "name": "08 - VEICULO- LEADS  - 22/04",
+      "imp": 1942,
+      "clk": 75,
+      "spend": 41.78,
+      "ctr": 3.861998,
+      "conv": 24,
+      "status": "ACTIVE"
+    },
+    "120244564194970675": {
+      "name": "07 - IMOVEL - LEADS 24/04",
+      "imp": 1923,
+      "clk": 69,
+      "spend": 17.33,
+      "ctr": 3.588144,
+      "conv": 14,
+      "status": "ACTIVE"
+    },
+    "120244564550830675": {
+      "name": "09 - IMOVEL - LEADS 24/04",
+      "imp": 1848,
+      "clk": 85,
+      "spend": 16.66,
+      "ctr": 4.599567,
+      "conv": 23,
+      "status": "ACTIVE"
+    },
+    "120244564550850675": {
+      "name": "09 - IMOVEL - LEADS 24/04",
+      "imp": 1365,
+      "clk": 39,
+      "spend": 14.43,
+      "ctr": 2.857143,
+      "conv": 6,
+      "status": "ACTIVE"
+    },
+    "120244564550870675": {
+      "name": "11 - IMOVEL - LEADS 24/04",
+      "imp": 1193,
+      "clk": 57,
+      "spend": 15.77,
+      "ctr": 4.777871,
+      "conv": 12,
+      "status": "ACTIVE"
+    },
+    "120244820735820675": {
+      "name": "09 - IMOVEL - LEADS 24/04 - ESCALANDO",
+      "imp": 1924,
+      "clk": 72,
+      "spend": 23.43,
+      "ctr": 3.742204,
+      "conv": 11,
+      "status": "ACTIVE"
+    },
+    "120244820735830675": {
+      "name": "09 - IMOVEL - LEADS 24/04 - ESCALANDO",
+      "imp": 1707,
+      "clk": 54,
+      "spend": 15.87,
+      "ctr": 3.163445,
+      "conv": 9,
+      "status": "PAUSED"
+    },
+    "120244820735840675": {
+      "name": "07 - IMOVEL - LEADS 04/04 - ESCALANDO",
+      "imp": 1136,
+      "clk": 43,
+      "spend": 15.74,
+      "ctr": 3.785211,
+      "conv": 10,
+      "status": "PAUSED"
+    },
+    "120244820735850675": {
+      "name": "08 - VEICULO- LEADS 04/04 - ESCALANDO",
+      "imp": 1093,
+      "clk": 33,
+      "spend": 26.23,
+      "ctr": 3.019213,
+      "conv": 8,
+      "status": "ACTIVE"
+    }
+  },
+  "act_1130730115332076": {
+    "120251616927130112": {
+      "name": "NEW 002 - IMÓVEL - LEADS",
+      "imp": 522,
+      "clk": 8,
+      "spend": 3.3,
+      "ctr": 1.532567,
+      "conv": 0,
+      "status": "ACTIVE"
+    },
+    "120251617374700112": {
+      "name": "NEW 005 - IMÓVEL - LEADS",
+      "imp": 3664,
+      "clk": 117,
+      "spend": 17.24,
+      "ctr": 3.193231,
+      "conv": 14,
+      "status": "ACTIVE"
+    },
+    "120251827013270112": {
+      "name": "TESTE 01 - VEICULO - LEADS",
+      "imp": 1823,
+      "clk": 23,
+      "spend": 14.28,
+      "ctr": 1.261657,
+      "conv": 4,
+      "status": "PAUSED"
+    },
+    "120251968288210112": {
+      "name": "NEW 005 - IMÓVEL - LEADS - 16/04",
+      "imp": 3287,
+      "clk": 101,
+      "spend": 16.53,
+      "ctr": 3.072711,
+      "conv": 15,
+      "status": "ACTIVE"
+    },
+    "120251968288250112": {
+      "name": "NEW 002 - IMÓVEL - LEADS  - 16/04",
+      "imp": 1828,
+      "clk": 39,
+      "spend": 14.81,
+      "ctr": 2.133479,
+      "conv": 6,
+      "status": "ACTIVE"
+    },
+    "120252443598530112": {
+      "name": "NEW IMAGEM - IMÓVEL - LEADS  - 23/04",
+      "imp": 0,
+      "clk": 0,
+      "spend": 0,
+      "ctr": 0,
+      "conv": 0,
+      "status": "PAUSED"
+    },
+    "120252828914450112": {
+      "name": "CLIENTE CONTEMPLADO - 28/04",
+      "imp": 8061,
+      "clk": 14,
+      "spend": 12.77,
+      "ctr": 0.173676,
+      "conv": 0,
+      "status": "PAUSED"
+    },
+    "120252845986840112": {
+      "name": "NEW 03 - VEICULO - LEADS - 28/04",
+      "imp": 657,
+      "clk": 10,
+      "spend": 9.84,
+      "ctr": 1.52207,
+      "conv": 2,
+      "status": "PAUSED"
+    },
+    "120252846119610112": {
+      "name": "NEW 02 - VEICULO - LEADS - 28/04",
+      "imp": 455,
+      "clk": 2,
+      "spend": 5.74,
+      "ctr": 0.43956,
+      "conv": 0,
+      "status": "PAUSED"
+    },
+    "120252846119620112": {
+      "name": "NEW 01 - VEICULO - LEADS - 28/04",
+      "imp": 1071,
+      "clk": 20,
+      "spend": 9.33,
+      "ctr": 1.867414,
+      "conv": 4,
+      "status": "PAUSED"
+    },
+    "120252977425690112": {
+      "name": "TESTE 01 - VEICULO - LEADS - 30/04",
+      "imp": 199,
+      "clk": 1,
+      "spend": 2.69,
+      "ctr": 0.502513,
+      "conv": 0,
+      "status": "PAUSED"
+    },
+    "120252977425710112": {
+      "name": "TESTE 01 - VEICULO - LEADS - 30/04",
+      "imp": 283,
+      "clk": 12,
+      "spend": 3.93,
+      "ctr": 4.240283,
+      "conv": 2,
+      "status": "PAUSED"
+    },
+    "120252977425760112": {
+      "name": "TESTE 01 - VEICULO - LEADS - 30/04",
+      "imp": 264,
+      "clk": 4,
+      "spend": 3.09,
+      "ctr": 1.515152,
+      "conv": 0,
+      "status": "PAUSED"
+    },
+    "120252981766090112": {
+      "name": "NEW 005 - IMÓVEL - LEADS - 30/04",
+      "imp": 365,
+      "clk": 8,
+      "spend": 3.78,
+      "ctr": 2.191781,
+      "conv": 4,
+      "status": "ACTIVE"
+    },
+    "120252981766100112": {
+      "name": "NEW 005 - IMÓVEL - LEADS - 30/04",
+      "imp": 311,
+      "clk": 10,
+      "spend": 2.33,
+      "ctr": 3.215434,
+      "conv": 0,
+      "status": "PAUSED"
+    },
+    "120252981766110112": {
+      "name": "NEW 005 - IMÓVEL - LEADS - 30/04",
+      "imp": 273,
+      "clk": 1,
+      "spend": 1.83,
+      "ctr": 0.3663,
+      "conv": 0,
+      "status": "ACTIVE"
+    }
+  },
+  "act_1285988570326497": {
+    "120247866893370427": {
+      "name": "IMOVEL - LEADS - 24/04",
+      "imp": 438,
+      "clk": 10,
+      "spend": 4.79,
+      "ctr": 2.283105,
+      "conv": 4,
+      "status": "PAUSED"
+    },
+    "120247866974430427": {
+      "name": "IMOVEL - LEADS - 24/04",
+      "imp": 343,
+      "clk": 2,
+      "spend": 4.97,
+      "ctr": 0.58309,
+      "conv": 0,
+      "status": "PAUSED"
+    },
+    "120247866974440427": {
+      "name": "IMOVEL - LEADS - 24/04",
+      "imp": 480,
+      "clk": 18,
+      "spend": 5.36,
+      "ctr": 3.75,
+      "conv": 4,
+      "status": "PAUSED"
+    },
+    "120247866974510427": {
+      "name": "IMOVEL - LEADS - 24/04",
+      "imp": 405,
+      "clk": 9,
+      "spend": 5.51,
+      "ctr": 2.222222,
+      "conv": 6,
+      "status": "PAUSED"
+    },
+    "120247866974530427": {
+      "name": "IMOVEL - LEADS - 24/04",
+      "imp": 265,
+      "clk": 6,
+      "spend": 4.26,
+      "ctr": 2.264151,
+      "conv": 0,
+      "status": "PAUSED"
+    },
+    "120247866974550427": {
+      "name": "IMOVEL - LEADS - 24/04",
+      "imp": 337,
+      "clk": 4,
+      "spend": 4.55,
+      "ctr": 1.186944,
+      "conv": 2,
+      "status": "PAUSED"
+    },
+    "120247866974560427": {
+      "name": "IMOVEL - LEADS - 24/04",
+      "imp": 275,
+      "clk": 10,
+      "spend": 4.01,
+      "ctr": 3.636364,
+      "conv": 0,
+      "status": "PAUSED"
+    },
+    "120247867243150427": {
+      "name": "02- IMÓVEL - WHATSAPP - CANAÃ DOS CARAJÁS - 24/04",
+      "imp": 1124,
+      "clk": 13,
+      "spend": 19.44,
+      "ctr": 1.156584,
+      "conv": 569,
+      "status": "PAUSED"
+    },
+    "120247867348180427": {
+      "name": "01 - IMÓVEL - WHATSAPP - CANAÃ DOS CARAJÁS - 24/04",
+      "imp": 1734,
+      "clk": 39,
+      "spend": 20.48,
+      "ctr": 2.249135,
+      "conv": 1102,
+      "status": "PAUSED"
+    },
+    "120248155371550427": {
+      "name": "01 - IMÓVEL - SIMULADOR - [CANAÃ] - 28/04",
+      "imp": 3915,
+      "clk": 93,
+      "spend": 42.56,
+      "ctr": 2.375479,
+      "conv": 0,
+      "status": "ACTIVE"
+    },
+    "120248157766890427": {
+      "name": "02 - MOTO  - SIMULADOR - [CANAÃ] - 28/04",
+      "imp": 3820,
+      "clk": 90,
+      "spend": 43.83,
+      "ctr": 2.356021,
+      "conv": 0,
+      "status": "ACTIVE"
+    },
+    "120248157929120427": {
+      "name": "03 - IMÓVEL - SIMULADOR - [CANAÃ] - 28/04",
+      "imp": 3077,
+      "clk": 85,
+      "spend": 45.45,
+      "ctr": 2.762431,
+      "conv": 0,
+      "status": "ACTIVE"
+    },
+    "120248164300370427": {
+      "name": "01 - IMÓVEL - SIMULADOR - [CANAÃ] - 28/04",
+      "imp": 1402,
+      "clk": 17,
+      "spend": 19.95,
+      "ctr": 1.212554,
+      "conv": 0,
+      "status": "PAUSED"
+    },
+    "120248173515380427": {
+      "name": "IMOVEL - LEADS - 24/04",
+      "imp": 82,
+      "clk": 1,
+      "spend": 1.04,
+      "ctr": 1.219512,
+      "conv": 0,
+      "status": "PAUSED"
+    },
+    "120248176843450427": {
+      "name": "IMÓVEL - SIMULEAD [PARAUPEBAS] - 28/04",
+      "imp": 281,
+      "clk": 4,
+      "spend": 2.37,
+      "ctr": 1.423488,
+      "conv": 0,
+      "status": "PAUSED"
+    },
+    "120248176928750427": {
+      "name": "05 - CARRO - SIMULEAD [PARAUPEBAS] - 28/04",
+      "imp": 111,
+      "clk": 2,
+      "spend": 1.76,
+      "ctr": 1.801802,
+      "conv": 0,
+      "status": "PAUSED"
+    },
+    "120248176928760427": {
+      "name": "02 - IMÓVEL - SIMULEAD [PARAUPEBAS] - 28/04",
+      "imp": 142,
+      "clk": 3,
+      "spend": 1.94,
+      "ctr": 2.112676,
+      "conv": 0,
+      "status": "PAUSED"
+    },
+    "120248176928790427": {
+      "name": "06 - CAMINHÃO BAU - SIMULEAD [PARAUPEBAS] - 28/04",
+      "imp": 395,
+      "clk": 4,
+      "spend": 5.35,
+      "ctr": 1.012658,
+      "conv": 0,
+      "status": "PAUSED"
+    },
+    "120248177869380427": {
+      "name": "02 - MOTO  - SIMULADOR - [CANAÃ] - 28/04 — Cópia",
+      "imp": 5814,
+      "clk": 113,
+      "spend": 58.26,
+      "ctr": 1.943584,
+      "conv": 1,
+      "status": "ACTIVE"
+    },
+    "120248177869400427": {
+      "name": "02 - CARRO  - SIMULADOR - [CANAÃ] - 28/04",
+      "imp": 4175,
+      "clk": 77,
+      "spend": 58.58,
+      "ctr": 1.844311,
+      "conv": 0,
+      "status": "ACTIVE"
+    },
+    "120248177869410427": {
+      "name": "02 - MOTO  - SIMULADOR - [CANAÃ] - 28/04",
+      "imp": 6081,
+      "clk": 139,
+      "spend": 62.21,
+      "ctr": 2.285808,
+      "conv": 0,
+      "status": "ACTIVE"
+    },
+    "120248214834810427": {
+      "name": "IMÓVEL - SIMULEAD [PARAUPEBAS] - 28/04 — Cópia",
+      "imp": 51,
+      "clk": 0,
+      "spend": 0.47,
+      "ctr": 0,
+      "conv": 0,
+      "status": "PAUSED"
+    },
+    "120248214834840427": {
+      "name": "06 - CAMINHÃO BAU - SIMULEAD [PARAUPEBAS] - 28/04 — Cópia",
+      "imp": 19,
+      "clk": 0,
+      "spend": 0.13,
+      "ctr": 0,
+      "conv": 0,
+      "status": "PAUSED"
+    },
+    "120248214834910427": {
+      "name": "02 - IMÓVEL - SIMULEAD [PARAUPEBAS] - 28/04 — Cópia",
+      "imp": 28,
+      "clk": 1,
+      "spend": 0.21,
+      "ctr": 3.571429,
+      "conv": 0,
+      "status": "PAUSED"
+    },
+    "120248214834940427": {
+      "name": "05 - CARRO - SIMULEAD [PARAUPEBAS] - 28/04 — Cópia",
+      "imp": 208,
+      "clk": 3,
+      "spend": 3.99,
+      "ctr": 1.442308,
+      "conv": 0,
+      "status": "PAUSED"
+    },
+    "120248215098170427": {
+      "name": "1/1 - IMÓVEL - SIMULEAD [PARAUPEBAS] - 28/04 — Cópia — Cópia",
+      "imp": 210,
+      "clk": 2,
+      "spend": 4.05,
+      "ctr": 0.952381,
+      "conv": 0,
+      "status": "ACTIVE"
+    },
+    "120248215098200427": {
+      "name": "1/0 - IMÓVEL - SIMULEAD [PARAUPEBAS] - 28/04 — Cópia",
+      "imp": 262,
+      "clk": 3,
+      "spend": 4.03,
+      "ctr": 1.145038,
+      "conv": 0,
+      "status": "PAUSED"
+    },
+    "120248221688880427": {
+      "name": "05 - CARRO - SIMULEAD [PARAUPEBAS] - 29/04",
+      "imp": 1553,
+      "clk": 49,
+      "spend": 25.35,
+      "ctr": 3.155184,
+      "conv": 0,
+      "status": "ACTIVE"
+    },
+    "120248221688890427": {
+      "name": "02 - IMÓVEL - SIMULEAD [PARAUPEBAS] - 29/04",
+      "imp": 2213,
+      "clk": 43,
+      "spend": 22.87,
+      "ctr": 1.943064,
+      "conv": 1,
+      "status": "ACTIVE"
+    },
+    "120248221895270427": {
+      "name": "06 - CAMINHÃO BAU - SIMULEAD [PARAUPEBAS] - 29/04",
+      "imp": 2195,
+      "clk": 45,
+      "spend": 40.26,
+      "ctr": 2.050114,
+      "conv": 0,
+      "status": "ACTIVE"
+    },
+    "120248221895280427": {
+      "name": "IMÓVEL - SIMULEAD [PARAUPEBAS] - 29/04",
+      "imp": 3233,
+      "clk": 58,
+      "spend": 38.14,
+      "ctr": 1.793999,
+      "conv": 1,
+      "status": "ACTIVE"
+    }
+  }
+}

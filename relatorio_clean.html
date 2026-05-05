@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Relatório Meta Ads — 27/04 a 03/05/2026</title>
+<style>
+@page { size: A4; margin: 22mm 18mm; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+  color: #111827;
+  font-size: 12pt;
+  line-height: 1.6;
+  background: white;
+}
+
+/* ====== CAPA ====== */
+.capa {
+  text-align: center;
+  padding: 60pt 0 40pt 0;
+  page-break-after: always;
+}
+.capa h1 {
+  font-size: 32pt;
+  font-weight: 700;
+  color: #1d4ed8;
+  margin-bottom: 8pt;
+  letter-spacing: -0.5pt;
+}
+.capa .sub {
+  font-size: 14pt;
+  color: #6b7280;
+  margin-bottom: 50pt;
+}
+.capa .periodo-box {
+  display: inline-block;
+  background: #1d4ed8;
+  color: white;
+  padding: 16pt 32pt;
+  border-radius: 8pt;
+  font-size: 16pt;
+  font-weight: 600;
+  margin-bottom: 40pt;
+}
+.capa .total-geral {
+  margin-top: 40pt;
+  padding: 24pt;
+  background: linear-gradient(135deg, #f0fdf4, #ecfdf5);
+  border: 2px solid #10b981;
+  border-radius: 12pt;
+  display: inline-block;
+}
+.capa .total-geral .label {
+  font-size: 11pt;
+  text-transform: uppercase;
+  letter-spacing: 1pt;
+  color: #047857;
+  font-weight: 600;
+}
+.capa .total-geral .valor {
+  font-size: 32pt;
+  font-weight: 700;
+  color: #065f46;
+  margin-top: 6pt;
+}
+.capa .info-rodape {
+  margin-top: 50pt;
+  font-size: 10pt;
+  color: #9ca3af;
+  font-style: italic;
+}
+
+/* ====== CONTAS ====== */
+.conta {
+  padding: 0;
+  margin: 0;
+}
+.conta.page-break {
+  page-break-before: always;
+}
+
+.conta-header {
+  border-bottom: 3px solid #1d4ed8;
+  padding-bottom: 14pt;
+  margin-bottom: 28pt;
+}
+.conta-header h2 {
+  font-size: 20pt;
+  font-weight: 700;
+  color: #1d4ed8;
+  margin-bottom: 4pt;
+}
+.conta-header .periodo {
+  font-size: 13pt;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.grupos {
+  margin-bottom: 30pt;
+}
+.grupo {
+  padding: 16pt 18pt;
+  margin-bottom: 14pt;
+  background: #f9fafb;
+  border-left: 5px solid #3b82f6;
+  border-radius: 0 6pt 6pt 0;
+  page-break-inside: avoid;
+}
+.grupo-titulo {
+  font-size: 13pt;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 10pt;
+  letter-spacing: 0.3pt;
+}
+.metricas {
+  display: flex;
+  flex-direction: column;
+  gap: 4pt;
+}
+.metrica {
+  font-size: 12pt;
+  color: #374151;
+}
+.metrica .label {
+  display: inline-block;
+  min-width: 130pt;
+  font-weight: 500;
+}
+.metrica .valor {
+  font-weight: 700;
+  color: #111827;
+}
+
+.total-conta {
+  margin-top: 24pt;
+  padding: 14pt 18pt;
+  background: #1e40af;
+  color: white;
+  border-radius: 6pt;
+  font-size: 14pt;
+  text-align: right;
+}
+.total-conta strong {
+  font-size: 18pt;
+  margin-left: 8pt;
+}
+
+/* ====== RODAPÉ FINAL ====== */
+.rodape-final {
+  page-break-before: always;
+  padding: 40pt 0;
+  text-align: center;
+}
+.rodape-final h2 {
+  font-size: 18pt;
+  color: #1d4ed8;
+  margin-bottom: 24pt;
+}
+.rodape-final .total-geral-card {
+  display: inline-block;
+  padding: 30pt 50pt;
+  background: linear-gradient(135deg, #1d4ed8, #1e40af);
+  color: white;
+  border-radius: 12pt;
+  margin: 20pt 0;
+}
+.rodape-final .total-geral-card .label {
+  font-size: 12pt;
+  text-transform: uppercase;
+  letter-spacing: 1.5pt;
+  opacity: 0.9;
+}
+.rodape-final .total-geral-card .valor {
+  font-size: 38pt;
+  font-weight: 700;
+  margin-top: 8pt;
+}
+.metodologia {
+  margin-top: 40pt;
+  padding: 18pt 22pt;
+  background: #fef3c7;
+  border-left: 4px solid #f59e0b;
+  border-radius: 4pt;
+  text-align: left;
+  font-size: 10pt;
+  color: #78350f;
+  line-height: 1.7;
+}
+.metodologia h3 { font-size: 11pt; margin-bottom: 8pt; color: #78350f; }
+.metodologia ul { margin-left: 18pt; margin-top: 6pt; }
+.metodologia li { margin-bottom: 4pt; }
+
+</style>
+</head>
+<body>
+
+<!-- ====== CAPA ====== -->
+<div class="capa">
+  <h1>Relatório Meta Ads</h1>
+  <div class="sub">Performance por Produto, Cidade e Tipo de Campanha</div>
+  <div class="periodo-box">27 de abril de 2026 a 03 de maio de 2026</div>
+  <div class="total-geral">
+    <div class="label">Gasto Total Consolidado</div>
+    <div class="valor">R$ 3.456,00</div>
+  </div>
+  <div class="info-rodape">8 contas analisadas · Gerado em 04/05/2026, 08:53:17</div>
+</div>
+
+<!-- ====== CONTAS ====== -->
+
+    <section class="conta ">
+      <header class="conta-header">
+        <h2>CA - Consórcio Certicon</h2>
+        <div class="periodo">27/04/2026 a 30/04/2026</div>
+      </header>
+      <div class="grupos">
+        
+      <div class="grupo">
+        <div class="grupo-titulo">IMÓVEL • Poços de Caldas • FORMULÁRIO</div>
+        <div class="metricas">
+          <div class="metrica"><span class="label">LEADS:</span> <span class="valor">41</span></div>
+          <div class="metrica"><span class="label">Custo por lead:</span> <span class="valor">R$ 3,16</span></div>
+        </div>
+      </div>
+      <div class="grupo">
+        <div class="grupo-titulo">IMÓVEL • Poços de Caldas • CONVERSÃO PERSONALIZADA</div>
+        <div class="metricas">
+          <div class="metrica"><span class="label">LEADS:</span> <span class="valor">7</span></div>
+          <div class="metrica"><span class="label">Custo por lead:</span> <span class="valor">R$ 3,26</span></div>
+        </div>
+      </div>
+      <div class="grupo">
+        <div class="grupo-titulo">CAMINHÃO • Poços de Caldas • FORMULÁRIO</div>
+        <div class="metricas">
+          <div class="metrica"><span class="label">LEADS:</span> <span class="valor">3</span></div>
+          <div class="metrica"><span class="label">Custo por lead:</span> <span class="valor">R$ 6,99</span></div>
+        </div>
+      </div>
+      <div class="grupo">
+        <div class="grupo-titulo">CAMINHÃO • Poços de Caldas • CONVERSÃO PERSONALIZADA</div>
+        <div class="metricas">
+          <div class="metrica"><span class="label">LEADS:</span> <span class="valor">3</span></div>
+          <div class="metrica"><span class="label">Custo por lead:</span> <span class="valor">R$ 12,89</span></div>
+        </div>
+      </div>
+      </div>
+      <footer class="total-conta">
+        Valor gasto total: <strong>R$ 213,76</strong>
+      </footer>
+    </section>
+    <section class="conta page-break">
+      <header class="conta-header">
+        <h2>CA - PROMOVE RN</h2>
+        <div class="periodo">27/04/2026 a 02/05/2026</div>
+      </header>
+      <div class="grupos">
+        
+      <div class="grupo">
+        <div class="grupo-titulo">IMÓVEL • Parauapebas • FORMULÁRIO</div>
+        <div class="metricas">
+          <div class="metrica"><span class="label">LEADS:</span> <span class="valor">83</span></div>
+          <div class="metrica"><span class="label">Custo por lead:</span> <span class="valor">R$ 2,85</span></div>
+        </div>
+      </div>
+      <div class="grupo">
+        <div class="grupo-titulo">CARRO • Parauapebas • FORMULÁRIO</div>
+        <div class="metricas">
+          <div class="metrica"><span class="label">LEADS:</span> <span class="valor">59</span></div>
+          <div class="metrica"><span class="label">Custo por lead:</span> <span class="valor">R$ 1,95</span></div>
+        </div>
+      </div>
+      </div>
+      <footer class="total-conta">
+        Valor gasto total: <strong>R$ 351,39</strong>
+      </footer>
+    </section>
+    <section class="conta page-break">
+      <header class="conta-header">
+        <h2>CA - Topázio - 3356</h2>
+        <div class="periodo">27/04/2026 a 03/05/2026</div>
+      </header>
+      <div class="grupos">
+        
+      <div class="grupo">
+        <div class="grupo-titulo">IMÓVEL • Brasília • FORMULÁRIO</div>
+        <div class="metricas">
+          <div class="metrica"><span class="label">LEADS:</span> <span class="valor">21</span></div>
+          <div class="metrica"><span class="label">Custo por lead:</span> <span class="valor">R$ 13,50</span></div>
+        </div>
+      </div>
+      <div class="grupo">
+        <div class="grupo-titulo">IMÓVEL • Brasília • WHATSAPP</div>
+        <div class="metricas">
+          <div class="metrica"><span class="label">LEADS:</span> <span class="valor">0</span></div>
+          <div class="metrica"><span class="label">Custo por lead:</span> <span class="valor">—</span></div>
+        </div>
+      </div>
+      </div>
+      <footer class="total-conta">
+        Valor gasto total: <strong>R$ 299,46</strong>
+      </footer>
+    </section>
+    <section class="conta page-break">
+      <header class="conta-header">
+        <h2>CA - Investbens</h2>
+        <div class="periodo">27/04/2026 a 03/05/2026</div>
+      </header>
+      <div class="grupos">
+        
+      <div class="grupo">
+        <div class="grupo-titulo">IMÓVEL • Rio Branco • FORMULÁRIO</div>
+        <div class="metricas">
+          <div class="metrica"><span class="label">LEADS:</span> <span class="valor">173</span></div>
+          <div class="metrica"><span class="label">Custo por lead:</span> <span class="valor">R$ 2,50</span></div>
+        </div>
+      </div>
+      <div class="grupo">
+        <div class="grupo-titulo">VAGA DE EMPREGO • Rio Branco • WHATSAPP</div>
+        <div class="metricas">
+          <div class="metrica"><span class="label">LEADS:</span> <span class="valor">32</span></div>
+          <div class="metrica"><span class="label">Custo por lead:</span> <span class="valor">R$ 2,74</span></div>
+        </div>
+      </div>
+      </div>
+      <footer class="total-conta">
+        Valor gasto total: <strong>R$ 526,58</strong>
+      </footer>
+    </section>
+    <section class="conta page-break">
+      <header class="conta-header">
+        <h2>CA - Malta Investimento</h2>
+        <div class="periodo">27/04/2026 a 03/05/2026</div>
+      </header>
+      <div class="grupos">
+        
+      <div class="grupo">
+        <div class="grupo-titulo">IMÓVEL • Parauapebas • FORMULÁRIO</div>
+        <div class="metricas">
+          <div class="metrica"><span class="label">LEADS:</span> <span class="valor">124</span></div>
+          <div class="metrica"><span class="label">Custo por lead:</span> <span class="valor">R$ 2,54</span></div>
+        </div>
+      </div>
+      <div class="grupo">
+        <div class="grupo-titulo">CARRO • Parauapebas • FORMULÁRIO</div>
+        <div class="metricas">
+          <div class="metrica"><span class="label">LEADS:</span> <span class="valor">43</span></div>
+          <div class="metrica"><span class="label">Custo por lead:</span> <span class="valor">R$ 4,62</span></div>
+        </div>
+      </div>
+      </div>
+      <footer class="total-conta">
+        Valor gasto total: <strong>R$ 516,41</strong>
+      </footer>
+    </section>
+    <section class="conta page-break">
+      <header class="conta-header">
+        <h2>CA - 04 Certicon - 0044</h2>
+        <div class="periodo">27/04/2026 a 02/05/2026</div>
+      </header>
+      <div class="grupos">
+        
+      <div class="grupo">
+        <div class="grupo-titulo">IMÓVEL • Poços de Caldas • WHATSAPP</div>
+        <div class="metricas">
+          <div class="metrica"><span class="label">LEADS:</span> <span class="valor">22</span></div>
+          <div class="metrica"><span class="label">Custo por lead:</span> <span class="valor">R$ 3,99</span></div>
+        </div>
+      </div>
+      </div>
+      <footer class="total-conta">
+        Valor gasto total: <strong>R$ 87,84</strong>
+      </footer>
+    </section>
+    <section class="conta page-break">
+      <header class="conta-header">
+        <h2>CA - Progresso</h2>
+        <div class="periodo">27/04/2026 a 03/05/2026</div>
+      </header>
+      <div class="grupos">
+        
+      <div class="grupo">
+        <div class="grupo-titulo">IMÓVEL • Senhor do Bonfim • FORMULÁRIO</div>
+        <div class="metricas">
+          <div class="metrica"><span class="label">LEADS:</span> <span class="valor">55</span></div>
+          <div class="metrica"><span class="label">Custo por lead:</span> <span class="valor">R$ 3,34</span></div>
+        </div>
+      </div>
+      <div class="grupo">
+        <div class="grupo-titulo">CARRO • Senhor do Bonfim • FORMULÁRIO</div>
+        <div class="metricas">
+          <div class="metrica"><span class="label">LEADS:</span> <span class="valor">13</span></div>
+          <div class="metrica"><span class="label">Custo por lead:</span> <span class="valor">R$ 5,44</span></div>
+        </div>
+      </div>
+      <div class="grupo">
+        <div class="grupo-titulo">OUTROS • Senhor do Bonfim • OUTROS</div>
+        <div class="metricas">
+          <div class="metrica"><span class="label">LEADS:</span> <span class="valor">0</span></div>
+          <div class="metrica"><span class="label">Custo por lead:</span> <span class="valor">—</span></div>
+        </div>
+      </div>
+      </div>
+      <footer class="total-conta">
+        Valor gasto total: <strong>R$ 282,52</strong>
+      </footer>
+    </section>
+    <section class="conta page-break">
+      <header class="conta-header">
+        <h2>Ribeiro 02</h2>
+        <div class="periodo">27/04/2026 a 03/05/2026</div>
+      </header>
+      <div class="grupos">
+        
+      <div class="grupo">
+        <div class="grupo-titulo">IMÓVEL • Parauapebas • CONVERSÃO PERSONALIZADA</div>
+        <div class="metricas">
+          <div class="metrica"><span class="label">LEADS:</span> <span class="valor">47</span></div>
+          <div class="metrica"><span class="label">Custo por lead:</span> <span class="valor">R$ 3,98</span></div>
+        </div>
+      </div>
+      <div class="grupo">
+        <div class="grupo-titulo">IMÓVEL • Cananã dos Carajás • CONVERSÃO PERSONALIZADA</div>
+        <div class="metricas">
+          <div class="metrica"><span class="label">LEADS:</span> <span class="valor">46</span></div>
+          <div class="metrica"><span class="label">Custo por lead:</span> <span class="valor">R$ 3,78</span></div>
+        </div>
+      </div>
+      <div class="grupo">
+        <div class="grupo-titulo">IMÓVEL • Parauapebas • FORMULÁRIO</div>
+        <div class="metricas">
+          <div class="metrica"><span class="label">LEADS:</span> <span class="valor">30</span></div>
+          <div class="metrica"><span class="label">Custo por lead:</span> <span class="valor">R$ 3,61</span></div>
+        </div>
+      </div>
+      <div class="grupo">
+        <div class="grupo-titulo">IMÓVEL • Cananã dos Carajás • WHATSAPP</div>
+        <div class="metricas">
+          <div class="metrica"><span class="label">LEADS:</span> <span class="valor">18</span></div>
+          <div class="metrica"><span class="label">Custo por lead:</span> <span class="valor">R$ 3,69</span></div>
+        </div>
+      </div>
+      <div class="grupo">
+        <div class="grupo-titulo">CARRO • Parauapebas • CONVERSÃO PERSONALIZADA</div>
+        <div class="metricas">
+          <div class="metrica"><span class="label">LEADS:</span> <span class="valor">23</span></div>
+          <div class="metrica"><span class="label">Custo por lead:</span> <span class="valor">R$ 3,37</span></div>
+        </div>
+      </div>
+      <div class="grupo">
+        <div class="grupo-titulo">CARRO • Cananã dos Carajás • CONVERSÃO PERSONALIZADA</div>
+        <div class="metricas">
+          <div class="metrica"><span class="label">LEADS:</span> <span class="valor">19</span></div>
+          <div class="metrica"><span class="label">Custo por lead:</span> <span class="valor">R$ 5,85</span></div>
+        </div>
+      </div>
+      <div class="grupo">
+        <div class="grupo-titulo">CAMINHÃO • Parauapebas • CONVERSÃO PERSONALIZADA</div>
+        <div class="metricas">
+          <div class="metrica"><span class="label">LEADS:</span> <span class="valor">14</span></div>
+          <div class="metrica"><span class="label">Custo por lead:</span> <span class="valor">R$ 6,70</span></div>
+        </div>
+      </div>
+      <div class="grupo">
+        <div class="grupo-titulo">MOTO • Cananã dos Carajás • CONVERSÃO PERSONALIZADA</div>
+        <div class="metricas">
+          <div class="metrica"><span class="label">LEADS:</span> <span class="valor">93</span></div>
+          <div class="metrica"><span class="label">Custo por lead:</span> <span class="valor">R$ 3,27</span></div>
+        </div>
+      </div>
+      </div>
+      <footer class="total-conta">
+        Valor gasto total: <strong>R$ 1.178,04</strong>
+      </footer>
+    </section>
+
+<!-- ====== RODAPÉ ====== -->
+<div class="rodape-final">
+  <h2>Resumo Geral</h2>
+  <div class="total-geral-card">
+    <div class="label">💰 Gasto Total Consolidado</div>
+    <div class="valor">R$ 3.456,00</div>
+  </div>
+  <div class="metodologia">
+    <h3>Metodologia</h3>
+    <ul>
+      <li>Período padrão: <strong>27/04/2026 a 03/05/2026</strong>. Contas que pararam de gastar antes de 03/05 mostram a data do último dia com gasto significativo (≥ R$ 1,00).</li>
+      <li><strong>FORMULÁRIO</strong>: leads via formulário Meta (<code>onsite_conversion.lead_grouped</code>).</li>
+      <li><strong>WHATSAPP</strong>: leads via conversa iniciada (<code>messaging_conversation_started_7d</code>).</li>
+      <li><strong>CONVERSÃO PERSONALIZADA</strong>: leads via pixel/conversão custom (<code>fb_pixel_lead</code> ou eventos custom).</li>
+      <li>Custo por lead = soma do gasto das campanhas com leads ÷ total de leads do grupo. Campanhas com 0 leads são ignoradas no cálculo do CPL, mas o gasto delas entra no Valor Total da conta.</li>
+      <li>Contas e campanhas sem gasto no período ou pausadas há mais de 7 dias foram omitidas.</li>
+    </ul>
+  </div>
+</div>
+
+</body>
+</html>

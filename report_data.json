@@ -1,0 +1,1395 @@
+{
+  "period": {
+    "since": "2026-04-27",
+    "until": "2026-05-03"
+  },
+  "accounts": {
+    "act_478905369997301": {
+      "name": "CA - Consórcio Certicon",
+      "_placeholder": true
+    },
+    "act_1466530014727381": {
+      "name": "CA - Topázio - 3356",
+      "_placeholder": true
+    },
+    "act_1774021543221635": {
+      "name": "CA - 04 Certicon - 0044",
+      "_placeholder": true
+    },
+    "act_957167073037577": {
+      "name": "CA - PROMOVE RN",
+      "campaigns": [
+        {
+          "id": "120244746884590361",
+          "name": "03 - IMÓVEL - LEADS - 25/04",
+          "spend": 12.84,
+          "impressions": 1212,
+          "clicks": 6,
+          "ctr": 0.49505,
+          "leads": 1,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 1,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120244746884620361",
+          "name": "05 - IMÓVEL - LEADS - 25/04",
+          "spend": 12.08,
+          "impressions": 1341,
+          "clicks": 19,
+          "ctr": 1.416853,
+          "leads": 1,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 1,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120244746884630361",
+          "name": "01 - IMÓVEL - LEADS - 25/04",
+          "spend": 31.83,
+          "impressions": 1858,
+          "clicks": 74,
+          "ctr": 3.982777,
+          "leads": 12,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 12,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120244746884650361",
+          "name": "04 - IMÓVEL - LEADS - 25/04",
+          "spend": 12.55,
+          "impressions": 1310,
+          "clicks": 20,
+          "ctr": 1.526718,
+          "leads": 2,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 2,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120244746884720361",
+          "name": "02 - IMÓVEL - LEADS - 25/04",
+          "spend": 31.4,
+          "impressions": 2094,
+          "clicks": 109,
+          "ctr": 5.205349,
+          "leads": 15,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 15,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120244747239820361",
+          "name": "01 - CARRO - LEADS - 25/04",
+          "spend": 33.14,
+          "impressions": 2913,
+          "clicks": 125,
+          "ctr": 4.291109,
+          "leads": 21,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 21,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120244747239840361",
+          "name": "01 - CARRO - LEADS - 25/04",
+          "spend": 12.44,
+          "impressions": 673,
+          "clicks": 10,
+          "ctr": 1.485884,
+          "leads": 1,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 1,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120244747239890361",
+          "name": "01 - CARRO - LEADS - 25/04",
+          "spend": 12.25,
+          "impressions": 978,
+          "clicks": 23,
+          "ctr": 2.351738,
+          "leads": 3,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 3,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120244918695560361",
+          "name": "02 - IMÓVEL - LEADS - 25/04 — Cópia",
+          "spend": 56.49,
+          "impressions": 4501,
+          "clicks": 200,
+          "ctr": 4.443457,
+          "leads": 25,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 25,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120244918695580361",
+          "name": "01 - CARRO - LEADS - 25/04 — Cópia",
+          "spend": 56.95,
+          "impressions": 5154,
+          "clicks": 220,
+          "ctr": 4.268529,
+          "leads": 34,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 34,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120244983540140361",
+          "name": "05 - IMÓVEL - LEADS - 29/04",
+          "spend": 16.04,
+          "impressions": 1078,
+          "clicks": 45,
+          "ctr": 4.174397,
+          "leads": 3,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 3,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120244983540150361",
+          "name": "02 - IMÓVEL - LEADS - 29/04",
+          "spend": 15.58,
+          "impressions": 1420,
+          "clicks": 58,
+          "ctr": 4.084507,
+          "leads": 6,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 6,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120244983540160361",
+          "name": "03 - IMÓVEL - LEADS - 29/04",
+          "spend": 15.66,
+          "impressions": 1122,
+          "clicks": 58,
+          "ctr": 5.16934,
+          "leads": 3,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 3,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120244983540170361",
+          "name": "04 - IMÓVEL - LEADS - 29/04",
+          "spend": 14.78,
+          "impressions": 1553,
+          "clicks": 79,
+          "ctr": 5.086929,
+          "leads": 9,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 9,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120244983540180361",
+          "name": "06 - IMÓVEL - LEADS - 29/04",
+          "spend": 17.36,
+          "impressions": 917,
+          "clicks": 52,
+          "ctr": 5.670665,
+          "leads": 6,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 6,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        }
+      ]
+    },
+    "act_1275206380648285": {
+      "name": "CA - Investbens",
+      "campaigns": [
+        {
+          "id": "120238399991880107",
+          "name": "01 - VAGA DE EMPREGO - WHATSAPP 02/01",
+          "spend": 51.84,
+          "impressions": 4892,
+          "clicks": 103,
+          "ctr": 2.105478,
+          "leads": 20,
+          "lead_type": "whatsapp",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 20,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120240031180830107",
+          "name": "10 - VAGA DE EMPREGO - WHATSAPP - 10/02",
+          "spend": 35.76,
+          "impressions": 4065,
+          "clicks": 88,
+          "ctr": 2.164822,
+          "leads": 12,
+          "lead_type": "whatsapp",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 12,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120242168643410107",
+          "name": "04 - IMOVEL - FORMULARIO - 30/03",
+          "spend": 111.98,
+          "impressions": 12005,
+          "clicks": 350,
+          "ctr": 2.915452,
+          "leads": 38,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 38,
+            "messaging_conversation_started_7d": 2,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120242168643450107",
+          "name": "03 - IMOVEL - FORMULARIO - 30/03",
+          "spend": 43.02,
+          "impressions": 4899,
+          "clicks": 108,
+          "ctr": 2.204532,
+          "leads": 5,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 5,
+            "messaging_conversation_started_7d": 1,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120243350934590107",
+          "name": "10 - IMOVEL - FORMULARIO - 20/04",
+          "spend": 44.74,
+          "impressions": 5308,
+          "clicks": 146,
+          "ctr": 2.750565,
+          "leads": 20,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 20,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120243763864970107",
+          "name": "02 - IMOVEL - FORMULARIO - 30/03 — Cópia",
+          "spend": 112.11,
+          "impressions": 10555,
+          "clicks": 286,
+          "ctr": 2.709616,
+          "leads": 31,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 31,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120243763865010107",
+          "name": "04 - IMOVEL - FORMULARIO - 30/03 — Cópia",
+          "spend": 6.58,
+          "impressions": 724,
+          "clicks": 10,
+          "ctr": 1.381215,
+          "leads": 0,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120243763865020107",
+          "name": "01 - IMOVEL - FORMULARIO - 30/03 — Cópia",
+          "spend": 6.79,
+          "impressions": 668,
+          "clicks": 17,
+          "ctr": 2.54491,
+          "leads": 2,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 2,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120243763865030107",
+          "name": "06 - IMOVEL - FORMULARIO - 30/03 — Cópia",
+          "spend": 113.76,
+          "impressions": 16274,
+          "clicks": 542,
+          "ctr": 3.330466,
+          "leads": 77,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 77,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        }
+      ]
+    },
+    "act_767057339654401": {
+      "name": "CA - Malta Investimento",
+      "campaigns": [
+        {
+          "id": "120243473853340675",
+          "name": "08 - VEICULO- LEADS 04/04",
+          "spend": 41.55,
+          "impressions": 2964,
+          "clicks": 79,
+          "ctr": 2.665317,
+          "leads": 9,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 9,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120243473853370675",
+          "name": "07 - IMOVEL - LEADS 04/04",
+          "spend": 41.67,
+          "impressions": 4017,
+          "clicks": 141,
+          "ctr": 3.510082,
+          "leads": 18,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 18,
+            "messaging_conversation_started_7d": 2,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120243473853400675",
+          "name": "09 - VEICULO - LEADS 04/04",
+          "spend": 1.04,
+          "impressions": 90,
+          "clicks": 0,
+          "ctr": 0,
+          "leads": 0,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120244133764650675",
+          "name": "02 - IMOVEL - LEADS 16/04",
+          "spend": 16.16,
+          "impressions": 1779,
+          "clicks": 51,
+          "ctr": 2.866779,
+          "leads": 4,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 4,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120244458253320675",
+          "name": "08 - VEICULO- LEADS  - 22/04",
+          "spend": 101.86,
+          "impressions": 5340,
+          "clicks": 212,
+          "ctr": 3.970037,
+          "leads": 27,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 27,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120244458253330675",
+          "name": "07 - IMOVEL - LEADS - 22/04",
+          "spend": 2.5,
+          "impressions": 128,
+          "clicks": 2,
+          "ctr": 1.5625,
+          "leads": 1,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 1,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120244564194970675",
+          "name": "07 - IMOVEL - LEADS 24/04",
+          "spend": 41.74,
+          "impressions": 4696,
+          "clicks": 165,
+          "ctr": 3.513629,
+          "leads": 18,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 18,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120244564550830675",
+          "name": "09 - IMOVEL - LEADS 24/04",
+          "spend": 41.73,
+          "impressions": 4960,
+          "clicks": 220,
+          "ctr": 4.435484,
+          "leads": 26,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 26,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120244564550850675",
+          "name": "09 - IMOVEL - LEADS 24/04",
+          "spend": 40.28,
+          "impressions": 3890,
+          "clicks": 133,
+          "ctr": 3.419023,
+          "leads": 17,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 17,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120244564550860675",
+          "name": "12 - IMOVEL - LEADS 24/04",
+          "spend": 1.57,
+          "impressions": 112,
+          "clicks": 4,
+          "ctr": 3.571429,
+          "leads": 1,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 1,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120244564550870675",
+          "name": "11 - IMOVEL - LEADS 24/04",
+          "spend": 42.23,
+          "impressions": 3604,
+          "clicks": 145,
+          "ctr": 4.023307,
+          "leads": 18,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 18,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120244564550890675",
+          "name": "10 - IMOVEL - LEADS 24/04",
+          "spend": 0.56,
+          "impressions": 111,
+          "clicks": 1,
+          "ctr": 0.900901,
+          "leads": 0,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120244564550900675",
+          "name": "08 - IMOVEL - LEADS 24/04",
+          "spend": 0.52,
+          "impressions": 57,
+          "clicks": 0,
+          "ctr": 0,
+          "leads": 0,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120244820735820675",
+          "name": "09 - IMOVEL - LEADS 24/04 - ESCALANDO",
+          "spend": 55.94,
+          "impressions": 4810,
+          "clicks": 161,
+          "ctr": 3.347193,
+          "leads": 13,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 13,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120244820735830675",
+          "name": "09 - IMOVEL - LEADS 24/04 - ESCALANDO",
+          "spend": 15.87,
+          "impressions": 1707,
+          "clicks": 54,
+          "ctr": 3.163445,
+          "leads": 4,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 4,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120244820735840675",
+          "name": "07 - IMOVEL - LEADS 04/04 - ESCALANDO",
+          "spend": 15.74,
+          "impressions": 1136,
+          "clicks": 43,
+          "ctr": 3.785211,
+          "leads": 4,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 4,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120244820735850675",
+          "name": "08 - VEICULO- LEADS 04/04 - ESCALANDO",
+          "spend": 55.45,
+          "impressions": 3006,
+          "clicks": 83,
+          "ctr": 2.761144,
+          "leads": 7,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 7,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        }
+      ]
+    },
+    "act_1130730115332076": {
+      "name": "CA - Progresso",
+      "campaigns": [
+        {
+          "id": "120251616927130112",
+          "name": "NEW 002 - IMÓVEL - LEADS",
+          "spend": 16.06,
+          "impressions": 2664,
+          "clicks": 56,
+          "ctr": 2.102102,
+          "leads": 2,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 2,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120251617374700112",
+          "name": "NEW 005 - IMÓVEL - LEADS",
+          "spend": 42.37,
+          "impressions": 9784,
+          "clicks": 320,
+          "ctr": 3.270646,
+          "leads": 14,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 14,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120251827013270112",
+          "name": "TESTE 01 - VEICULO - LEADS",
+          "spend": 31.47,
+          "impressions": 4322,
+          "clicks": 58,
+          "ctr": 1.341971,
+          "leads": 5,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 5,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120251828117020112",
+          "name": "TESTE 03 - VEICULO - LEADS",
+          "spend": 3.94,
+          "impressions": 293,
+          "clicks": 4,
+          "ctr": 1.365188,
+          "leads": 1,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 1,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120251968288170112",
+          "name": "TESTE 01 - VEICULO - LEADS - 16/04",
+          "spend": 2.44,
+          "impressions": 287,
+          "clicks": 1,
+          "ctr": 0.348432,
+          "leads": 0,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120251968288210112",
+          "name": "NEW 005 - IMÓVEL - LEADS - 16/04",
+          "spend": 44.41,
+          "impressions": 9372,
+          "clicks": 279,
+          "ctr": 2.976953,
+          "leads": 24,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 24,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120251968288250112",
+          "name": "NEW 002 - IMÓVEL - LEADS  - 16/04",
+          "spend": 28.08,
+          "impressions": 3399,
+          "clicks": 88,
+          "ctr": 2.588997,
+          "leads": 8,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 8,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120252443598530112",
+          "name": "NEW IMAGEM - IMÓVEL - LEADS  - 23/04",
+          "spend": 0.93,
+          "impressions": 206,
+          "clicks": 3,
+          "ctr": 1.456311,
+          "leads": 0,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120252828914450112",
+          "name": "CLIENTE CONTEMPLADO - 28/04",
+          "spend": 14.55,
+          "impressions": 9067,
+          "clicks": 16,
+          "ctr": 0.176464,
+          "leads": 0,
+          "lead_type": "none",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120252845986840112",
+          "name": "NEW 03 - VEICULO - LEADS - 28/04",
+          "spend": 9.84,
+          "impressions": 657,
+          "clicks": 10,
+          "ctr": 1.52207,
+          "leads": 1,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 1,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120252846119610112",
+          "name": "NEW 02 - VEICULO - LEADS - 28/04",
+          "spend": 5.74,
+          "impressions": 455,
+          "clicks": 2,
+          "ctr": 0.43956,
+          "leads": 0,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120252846119620112",
+          "name": "NEW 01 - VEICULO - LEADS - 28/04",
+          "spend": 9.33,
+          "impressions": 1071,
+          "clicks": 20,
+          "ctr": 1.867414,
+          "leads": 2,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 2,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120252977425690112",
+          "name": "TESTE 01 - VEICULO - LEADS - 30/04",
+          "spend": 4.47,
+          "impressions": 325,
+          "clicks": 1,
+          "ctr": 0.307692,
+          "leads": 0,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120252977425710112",
+          "name": "TESTE 01 - VEICULO - LEADS - 30/04",
+          "spend": 6.9,
+          "impressions": 579,
+          "clicks": 13,
+          "ctr": 2.24525,
+          "leads": 1,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 1,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120252977425760112",
+          "name": "TESTE 01 - VEICULO - LEADS - 30/04",
+          "spend": 9.28,
+          "impressions": 838,
+          "clicks": 16,
+          "ctr": 1.909308,
+          "leads": 3,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 3,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120252981766090112",
+          "name": "NEW 005 - IMÓVEL - LEADS - 30/04",
+          "spend": 19.41,
+          "impressions": 3359,
+          "clicks": 47,
+          "ctr": 1.399226,
+          "leads": 4,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 4,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120252981766100112",
+          "name": "NEW 005 - IMÓVEL - LEADS - 30/04",
+          "spend": 14.4,
+          "impressions": 1890,
+          "clicks": 53,
+          "ctr": 2.804233,
+          "leads": 1,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 1,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120252981766110112",
+          "name": "NEW 005 - IMÓVEL - LEADS - 30/04",
+          "spend": 18.9,
+          "impressions": 2981,
+          "clicks": 45,
+          "ctr": 1.509561,
+          "leads": 2,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 2,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        }
+      ]
+    },
+    "act_1285988570326497": {
+      "name": "Ribeiro 02",
+      "campaigns": [
+        {
+          "id": "120247866893370427",
+          "name": "IMOVEL - LEADS - 24/04",
+          "spend": 17.88,
+          "impressions": 2108,
+          "clicks": 38,
+          "ctr": 1.802657,
+          "leads": 7,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 7,
+            "messaging_conversation_started_7d": 8,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120247866974430427",
+          "name": "IMOVEL - LEADS - 24/04",
+          "spend": 17.15,
+          "impressions": 1284,
+          "clicks": 11,
+          "ctr": 0.856698,
+          "leads": 0,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 1,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120247866974440427",
+          "name": "IMOVEL - LEADS - 24/04",
+          "spend": 18.5,
+          "impressions": 1851,
+          "clicks": 57,
+          "ctr": 3.079417,
+          "leads": 7,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 7,
+            "messaging_conversation_started_7d": 7,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120247866974510427",
+          "name": "IMOVEL - LEADS - 24/04",
+          "spend": 19.63,
+          "impressions": 1775,
+          "clicks": 38,
+          "ctr": 2.140845,
+          "leads": 11,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 11,
+            "messaging_conversation_started_7d": 12,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120247866974530427",
+          "name": "IMOVEL - LEADS - 24/04",
+          "spend": 16.71,
+          "impressions": 1041,
+          "clicks": 21,
+          "ctr": 2.017291,
+          "leads": 2,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 2,
+            "messaging_conversation_started_7d": 2,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120247866974550427",
+          "name": "IMOVEL - LEADS - 24/04",
+          "spend": 19.03,
+          "impressions": 1602,
+          "clicks": 34,
+          "ctr": 2.122347,
+          "leads": 2,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 2,
+            "messaging_conversation_started_7d": 2,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120247866974560427",
+          "name": "IMOVEL - LEADS - 24/04",
+          "spend": 16.56,
+          "impressions": 1227,
+          "clicks": 26,
+          "ctr": 2.118989,
+          "leads": 1,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 1,
+            "messaging_conversation_started_7d": 1,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120247867243150427",
+          "name": "02- IMÓVEL - WHATSAPP - CANAÃ DOS CARAJÁS - 24/04",
+          "spend": 32.71,
+          "impressions": 2215,
+          "clicks": 31,
+          "ctr": 1.399549,
+          "leads": 6,
+          "lead_type": "whatsapp",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 6,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120247867348180427",
+          "name": "01 - IMÓVEL - WHATSAPP - CANAÃ DOS CARAJÁS - 24/04",
+          "spend": 33.64,
+          "impressions": 3087,
+          "clicks": 66,
+          "ctr": 2.137998,
+          "leads": 12,
+          "lead_type": "whatsapp",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 12,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120248155371550427",
+          "name": "01 - IMÓVEL - SIMULADOR - [CANAÃ] - 28/04",
+          "spend": 86.47,
+          "impressions": 9127,
+          "clicks": 234,
+          "ctr": 2.563822,
+          "leads": 16,
+          "lead_type": "pixel",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120248157766890427",
+          "name": "02 - MOTO  - SIMULADOR - [CANAÃ] - 28/04",
+          "spend": 86.61,
+          "impressions": 9870,
+          "clicks": 214,
+          "ctr": 2.168186,
+          "leads": 24,
+          "lead_type": "pixel",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120248157929120427",
+          "name": "03 - IMÓVEL - SIMULADOR - [CANAÃ] - 28/04",
+          "spend": 87.22,
+          "impressions": 7211,
+          "clicks": 203,
+          "ctr": 2.815144,
+          "leads": 30,
+          "lead_type": "pixel",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120248164300370427",
+          "name": "01 - IMÓVEL - SIMULADOR - [CANAÃ] - 28/04",
+          "spend": 19.95,
+          "impressions": 1402,
+          "clicks": 17,
+          "ctr": 1.212554,
+          "leads": 0,
+          "lead_type": "pixel",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120248173515380427",
+          "name": "IMOVEL - LEADS - 24/04",
+          "spend": 1.04,
+          "impressions": 82,
+          "clicks": 1,
+          "ctr": 1.219512,
+          "leads": 0,
+          "lead_type": "form",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120248176843450427",
+          "name": "IMÓVEL - SIMULEAD [PARAUPEBAS] - 28/04",
+          "spend": 2.37,
+          "impressions": 281,
+          "clicks": 4,
+          "ctr": 1.423488,
+          "leads": 0,
+          "lead_type": "pixel",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120248176928750427",
+          "name": "05 - CARRO - SIMULEAD [PARAUPEBAS] - 28/04",
+          "spend": 1.76,
+          "impressions": 111,
+          "clicks": 2,
+          "ctr": 1.801802,
+          "leads": 0,
+          "lead_type": "pixel",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120248176928760427",
+          "name": "02 - IMÓVEL - SIMULEAD [PARAUPEBAS] - 28/04",
+          "spend": 1.94,
+          "impressions": 142,
+          "clicks": 3,
+          "ctr": 2.112676,
+          "leads": 0,
+          "lead_type": "pixel",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120248176928790427",
+          "name": "06 - CAMINHÃO BAU - SIMULEAD [PARAUPEBAS] - 28/04",
+          "spend": 5.35,
+          "impressions": 395,
+          "clicks": 4,
+          "ctr": 1.012658,
+          "leads": 0,
+          "lead_type": "pixel",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120248177869380427",
+          "name": "02 - MOTO  - SIMULADOR - [CANAÃ] - 28/04 — Cópia",
+          "spend": 106.97,
+          "impressions": 12594,
+          "clicks": 246,
+          "ctr": 1.953311,
+          "leads": 31,
+          "lead_type": "pixel",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120248177869400427",
+          "name": "02 - CARRO  - SIMULADOR - [CANAÃ] - 28/04",
+          "spend": 111.21,
+          "impressions": 8692,
+          "clicks": 164,
+          "ctr": 1.886792,
+          "leads": 19,
+          "lead_type": "pixel",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120248177869410427",
+          "name": "02 - MOTO  - SIMULADOR - [CANAÃ] - 28/04",
+          "spend": 110.47,
+          "impressions": 12526,
+          "clicks": 236,
+          "ctr": 1.884081,
+          "leads": 38,
+          "lead_type": "pixel",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120248214834810427",
+          "name": "IMÓVEL - SIMULEAD [PARAUPEBAS] - 28/04 — Cópia",
+          "spend": 0.47,
+          "impressions": 51,
+          "clicks": 0,
+          "ctr": 0,
+          "leads": 0,
+          "lead_type": "pixel",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120248214834840427",
+          "name": "06 - CAMINHÃO BAU - SIMULEAD [PARAUPEBAS] - 28/04 — Cópia",
+          "spend": 0.13,
+          "impressions": 19,
+          "clicks": 0,
+          "ctr": 0,
+          "leads": 0,
+          "lead_type": "pixel",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120248214834910427",
+          "name": "02 - IMÓVEL - SIMULEAD [PARAUPEBAS] - 28/04 — Cópia",
+          "spend": 0.21,
+          "impressions": 28,
+          "clicks": 1,
+          "ctr": 3.571429,
+          "leads": 0,
+          "lead_type": "pixel",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120248214834940427",
+          "name": "05 - CARRO - SIMULEAD [PARAUPEBAS] - 28/04 — Cópia",
+          "spend": 5.18,
+          "impressions": 287,
+          "clicks": 8,
+          "ctr": 2.787456,
+          "leads": 3,
+          "lead_type": "pixel",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120248215098170427",
+          "name": "1/1 - IMÓVEL - SIMULEAD [PARAUPEBAS] - 28/04 — Cópia — Cópia",
+          "spend": 21.9,
+          "impressions": 1873,
+          "clicks": 28,
+          "ctr": 1.494928,
+          "leads": 4,
+          "lead_type": "pixel",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120248215098200427",
+          "name": "1/0 - IMÓVEL - SIMULEAD [PARAUPEBAS] - 28/04 — Cópia",
+          "spend": 5.96,
+          "impressions": 426,
+          "clicks": 7,
+          "ctr": 1.643192,
+          "leads": 0,
+          "lead_type": "pixel",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120248221688880427",
+          "name": "05 - CARRO - SIMULEAD [PARAUPEBAS] - 29/04",
+          "spend": 72.24,
+          "impressions": 5579,
+          "clicks": 161,
+          "ctr": 2.885822,
+          "leads": 20,
+          "lead_type": "pixel",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120248221688890427",
+          "name": "02 - IMÓVEL - SIMULEAD [PARAUPEBAS] - 29/04",
+          "spend": 71.11,
+          "impressions": 7305,
+          "clicks": 190,
+          "ctr": 2.600958,
+          "leads": 18,
+          "lead_type": "pixel",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120248221895270427",
+          "name": "06 - CAMINHÃO BAU - SIMULEAD [PARAUPEBAS] - 29/04",
+          "spend": 93.75,
+          "impressions": 6144,
+          "clicks": 129,
+          "ctr": 2.099609,
+          "leads": 14,
+          "lead_type": "pixel",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        },
+        {
+          "id": "120248221895280427",
+          "name": "IMÓVEL - SIMULEAD [PARAUPEBAS] - 29/04",
+          "spend": 93.92,
+          "impressions": 8454,
+          "clicks": 220,
+          "ctr": 2.602318,
+          "leads": 25,
+          "lead_type": "pixel",
+          "actions": {
+            "lead_grouped": 0,
+            "messaging_conversation_started_7d": 0,
+            "fb_pixel_lead": 0
+          }
+        }
+      ]
+    }
+  }
+}

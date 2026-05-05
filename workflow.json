@@ -1,0 +1,214 @@
+{
+  "name": "WhatsApp - Relatorio Meta Ads",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "evolution-relatorio",
+        "responseMode": "onReceived",
+        "responseData": "noData",
+        "responseCode": 200,
+        "options": {}
+      },
+      "id": "node-webhook",
+      "name": "Webhook Evolution",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [240, 300],
+      "webhookId": "evolution-relatorio"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "msg",
+              "name": "messageText",
+              "value": "={{ ($json.body.data.message?.conversation || $json.body.data.message?.extendedTextMessage?.text || '').trim() }}",
+              "type": "string"
+            },
+            {
+              "id": "jid",
+              "name": "remoteJid",
+              "value": "={{ $json.body.data.key.remoteJid }}",
+              "type": "string"
+            },
+            {
+              "id": "inst",
+              "name": "instance",
+              "value": "={{ $json.body.instance }}",
+              "type": "string"
+            },
+            {
+              "id": "fme",
+              "name": "fromMe",
+              "value": "={{ $json.body.data.key.fromMe }}",
+              "type": "boolean"
+            },
+            {
+              "id": "ev",
+              "name": "event",
+              "value": "={{ $json.body.event }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "node-set",
+      "name": "Extrai dados",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [460, 300]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": { "version": 2, "caseSensitive": false, "typeValidation": "loose" },
+          "combinator": "and",
+          "conditions": [
+            {
+              "id": "c1",
+              "leftValue": "={{ $json.messageText.toLowerCase() }}",
+              "rightValue": "/relatorio",
+              "operator": { "type": "string", "operation": "startsWith" }
+            },
+            {
+              "id": "c2",
+              "leftValue": "={{ $json.fromMe }}",
+              "rightValue": "",
+              "operator": { "type": "boolean", "operation": "false", "singleValue": true }
+            },
+            {
+              "id": "c3",
+              "leftValue": "={{ $json.event }}",
+              "rightValue": "messages.upsert",
+              "operator": { "type": "string", "operation": "equals" }
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "node-if",
+      "name": "Eh /relatorio?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [680, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "=http://161.97.148.99:8080/message/sendText/{{ $('Extrai dados').first().json.instance }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "apikey", "value": "={{ $env.EVOLUTION_API_KEY }}" },
+            { "name": "Content-Type", "value": "application/json" }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"number\": \"{{ $('Extrai dados').first().json.remoteJid }}\",\n  \"text\": \"⏳ Gerando relatório do Meta Ads, aguarde...\"\n}",
+        "options": { "timeout": 15000 }
+      },
+      "id": "node-ack",
+      "name": "Acknowledge no WhatsApp",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [900, 240]
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "https://graph.facebook.com/v22.0/me/adaccounts",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            { "name": "access_token", "value": "={{ $env.META_ACCESS_TOKEN }}" },
+            {
+              "name": "fields",
+              "value": "=name,account_status,insights.time_range({\"since\":\"{{ $now.minus({days:3}).toFormat('yyyy-MM-dd') }}\",\"until\":\"{{ $now.toFormat('yyyy-MM-dd') }}\"}).level(campaign).limit(100){campaign_name,spend,actions,cost_per_action_type}"
+            },
+            { "name": "limit", "value": "50" }
+          ]
+        },
+        "options": { "timeout": 60000 }
+      },
+      "id": "node-meta",
+      "name": "Meta Graph API",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [1120, 240]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.anthropic.com/v1/messages",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "x-api-key", "value": "={{ $env.ANTHROPIC_API_KEY }}" },
+            { "name": "anthropic-version", "value": "2023-06-01" },
+            { "name": "content-type", "value": "application/json" }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"model\": \"claude-opus-4-7\",\n  \"max_tokens\": 4096,\n  \"system\": \"Você é um analista de Meta Ads. Receba o JSON com dados das contas e gere um relatório em pt-BR agrupado por PRODUTO + CIDADE + TIPO. Tipos: FORMULÁRIO (action lead_grouped), WHATSAPP (actions messaging_*), CONVERSÃO PERSONALIZADA (fb_pixel_lead ou offsite_conversion.custom.*). Some leads do mesmo grupo. CPL = gasto_total/leads_total (ponderado, igual ao gerenciador Meta). Formato por conta:\\n\\n[NOME DA CONTA] - [PERÍODO]\\n\\n[PRODUTO] - [CIDADE] - [TIPO]\\nLEADS: X\\nCusto por lead: R$ X,XX\\n\\nValor gasto: R$ X.XXX,XX\\n\\nIgnore contas sem atividade. Ao final, mostre o gasto total geral consolidado.\",\n  \"messages\": [\n    {\n      \"role\": \"user\",\n      \"content\": \"Comando do usuário: {{ $('Extrai dados').first().json.messageText }}\\n\\nDados das contas Meta Ads:\\n{{ JSON.stringify($json).replace(/\\\\/g, '\\\\\\\\').replace(/\\\"/g, '\\\\\\\"').replace(/\\n/g, '\\\\n') }}\"\n    }\n  ]\n}",
+        "options": { "timeout": 120000 }
+      },
+      "id": "node-claude",
+      "name": "Claude (Anthropic)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [1340, 240]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "=http://161.97.148.99:8080/message/sendText/{{ $('Extrai dados').first().json.instance }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "apikey", "value": "={{ $env.EVOLUTION_API_KEY }}" },
+            { "name": "Content-Type", "value": "application/json" }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"number\": \"{{ $('Extrai dados').first().json.remoteJid }}\",\n  \"text\": {{ JSON.stringify($json.content[0].text) }}\n}",
+        "options": { "timeout": 30000 }
+      },
+      "id": "node-evo-send",
+      "name": "Envia relatorio WhatsApp",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [1560, 240]
+    }
+  ],
+  "connections": {
+    "Webhook Evolution": {
+      "main": [[{ "node": "Extrai dados", "type": "main", "index": 0 }]]
+    },
+    "Extrai dados": {
+      "main": [[{ "node": "Eh /relatorio?", "type": "main", "index": 0 }]]
+    },
+    "Eh /relatorio?": {
+      "main": [
+        [{ "node": "Acknowledge no WhatsApp", "type": "main", "index": 0 }],
+        []
+      ]
+    },
+    "Acknowledge no WhatsApp": {
+      "main": [[{ "node": "Meta Graph API", "type": "main", "index": 0 }]]
+    },
+    "Meta Graph API": {
+      "main": [[{ "node": "Claude (Anthropic)", "type": "main", "index": 0 }]]
+    },
+    "Claude (Anthropic)": {
+      "main": [[{ "node": "Envia relatorio WhatsApp", "type": "main", "index": 0 }]]
+    }
+  },
+  "settings": { "executionOrder": "v1" },
+  "pinData": {}
+}
