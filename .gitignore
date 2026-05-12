@@ -25,3 +25,9 @@ npm-debug.log*
 acessos-meta.md
 *.csv
 .next-dev.log
+
+# perfis criados via UI (contêm tokens — NUNCA commitar)
+data/
+
+# cache incremental do TypeScript
+tsconfig.tsbuildinfo

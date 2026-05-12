@@ -83,15 +83,19 @@ Gasto total geral consolidado: R$ <x,xx>     ← apenas se >1 conta
 
 ### Categorias (pelo nome da campanha)
 
-- `IMÓVEL` (contém "IMOVEL" ou "IMÓVEL")
-- `CARRO` (contém "VEICULO", "CARRO")
-- `CAMINHÃO` (contém "CAMINHÃO" ou "CAMINHAO")
+- `IMÓVEL` (contém "IMOVEL", "IMÓVEL" ou "TERRENO")
+- `CARRO` (contém "VEICULO", "VEÍCULO" ou "CARRO")
+- `CAMINHÃO` (contém "CAMINH")
 - `MOTO` (contém "MOTO")
+- `MAQUINÁRIO` (contém "MAQUINARIO" ou "MAQUINÁRIO")
 - `VAGA DE EMPREGO` (contém "VAGA")
 - `CLIENTE CONTEMPLADO` (contém "CLIENTE CONTEMPLADO")
+- `SERVIÇO` (contém "VARIZES", "CLÍNIC", "CLINIC", "CONSULTÓRIO", "CONSULTORIO" ou prefixo de tratamento `DR.`/`DRA.`)
 - `OUTROS` (não classificados)
 
-Ordem de exibição: IMÓVEL → CARRO → CAMINHÃO → MOTO → VAGA DE EMPREGO → CLIENTE CONTEMPLADO → OUTROS.
+Ordem de exibição: IMÓVEL → CARRO → CAMINHÃO → MOTO → MAQUINÁRIO → VAGA DE EMPREGO → CLIENTE CONTEMPLADO → SERVIÇO → OUTROS.
+
+> **Histórico (12/05/2026):** as categorias `MAQUINÁRIO` e `SERVIÇO` foram adicionadas para cobrir campanhas que antes caíam em `OUTROS` — máquinas/equipamentos (ex.: campanhas `MAQUINARIO - FORMULARIO` da CA - Investbens) e clientes de serviços médicos (ex.: campanhas `DR. PAULO - MENSAGEM - WHATSAPP - PARAUAPEBAS` da CA - DR. PAULO MORAES). `TERRENO` virou alias de `IMÓVEL` (terreno é imóvel) para cobrir campanhas tipo `CAPTAÇÃO TERRENO - LEADS` (ex.: conta Captação de parceiros). A regra está implementada em [app/api/reports/route.ts](../../app/api/reports/route.ts) na função `categorize()`.
 
 ### Tipos (FORMULÁRIO / WHATSAPP / CONVERSÃO PERSONALIZADA / ENGAJAMENTO)
 
