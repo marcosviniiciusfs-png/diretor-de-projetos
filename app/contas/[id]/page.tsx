@@ -1,5 +1,9 @@
 import Link from "next/link";
 import { getAccountInsights, listCampaigns } from "@/lib/meta-ads";
+import { getActiveToken } from "@/lib/profiles";
+import { TokenMissing } from "@/app/components/TokenMissing";
+
+export const dynamic = "force-dynamic";
 
 function brl(valor: string | undefined) {
   if (!valor) return "R$ 0,00";
@@ -17,18 +21,26 @@ export default async function ContaPage({
   params: Promise<{ id: string }>;
 }) {
   const { id } = await params;
+  const { profile, token } = await getActiveToken();
+
+  if (!token) {
+    return <TokenMissing profile={profile} />;
+  }
+
   const [insights, campaigns] = await Promise.all([
-    getAccountInsights(id).catch(() => null),
-    listCampaigns(id).catch(() => []),
+    getAccountInsights(id, token).catch(() => null),
+    listCampaigns(id, token).catch(() => []),
   ]);
 
   return (
-    <main className="mx-auto max-w-6xl px-6 py-10">
+    <main className="px-8 py-10">
       <Link href="/" className="text-sm text-neutral-400 hover:text-neutral-200">
-        ← Voltar
+        ← Voltar ao painel
       </Link>
-      <h1 className="mt-3 text-2xl font-semibold">{id}</h1>
-      <p className="text-sm text-neutral-500">Últimos 30 dias</p>
+      <h1 className="mt-3 text-2xl font-semibold text-neutral-100">{id}</h1>
+      <p className="text-sm text-neutral-500">
+        Perfil: {profile.name} · Últimos 30 dias
+      </p>
 
       {insights ? (
         <section className="mt-8 grid grid-cols-2 gap-4 md:grid-cols-4">
@@ -47,7 +59,9 @@ export default async function ContaPage({
       )}
 
       <section className="mt-10">
-        <h2 className="mb-4 text-lg font-medium">Campanhas ({campaigns.length})</h2>
+        <h2 className="mb-4 text-lg font-medium text-neutral-200">
+          Campanhas ({campaigns.length})
+        </h2>
         <div className="overflow-hidden rounded-lg border border-neutral-800">
           <table className="w-full text-sm">
             <thead className="bg-neutral-900 text-left text-neutral-400">
@@ -69,12 +83,12 @@ export default async function ContaPage({
               {campaigns.map((c) => (
                 <tr key={c.id} className="hover:bg-neutral-900/50">
                   <td className="px-4 py-3">
-                    <div className="font-medium">{c.name}</div>
+                    <div className="font-medium text-neutral-200">{c.name}</div>
                     <div className="text-xs text-neutral-500">{c.id}</div>
                   </td>
                   <td className="px-4 py-3 text-neutral-300">{c.objective ?? "—"}</td>
                   <td className="px-4 py-3 text-neutral-300">{c.effective_status ?? c.status}</td>
-                  <td className="px-4 py-3 text-right tabular-nums">
+                  <td className="px-4 py-3 text-right tabular-nums text-neutral-200">
                     {c.daily_budget
                       ? brl(String(Number(c.daily_budget) / 100))
                       : c.lifetime_budget
@@ -95,7 +109,7 @@ function Stat({ label, value }: { label: string; value: string }) {
   return (
     <div className="rounded-lg border border-neutral-800 bg-neutral-950 p-4">
       <div className="text-xs uppercase tracking-wider text-neutral-500">{label}</div>
-      <div className="mt-1 text-xl font-semibold tabular-nums">{value}</div>
+      <div className="mt-1 text-xl font-semibold tabular-nums text-neutral-100">{value}</div>
     </div>
   );
 }
